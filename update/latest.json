@@ -1,9 +1,9 @@
 {
-  "versionCode": 23,
-  "versionName": "1.2.0",
-  "url": "https://raw.githubusercontent.com/eb123434/diario-apk/4fd223aba7afdec40f70025fc25fabdeff7c4270/Diariolau-1.2.0-23.apk",
-  "bytes": 69853489,
-  "md5": "994b4893b7a73fbda48e1d5d3493a859",
-  "notes": "Atualize para continuar usando o DiárioLau. Veja as melhorias nas publicações, na privacidade e no visual.",
-  "publishedAt": "2026-11-30T12:54:44.982Z"
+  "versionCode": 24,
+  "versionName": "1.2.1",
+  "url": "https://raw.githubusercontent.com/eb123434/diario-apk/4ef74969b1395f5f72471b83f03d9ab39e423733/Diariolau-1.2.1-24.apk",
+  "bytes": 69862369,
+  "md5": "de37bc7666b96684237204a7bdc35b3b",
+  "notes": "Sino e configurações no cabeçalho. As publicações continuam na tela ao voltar ao perfil. Ajustes ao editar o perfil e ao gerenciar contatos e bloqueios.",
+  "publishedAt": "2026-11-30T14:23:37.771Z"
 }

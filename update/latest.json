@@ -1,9 +1,9 @@
 {
-  "versionCode": 22,
-  "versionName": "1.1.1",
-  "url": "https://raw.githubusercontent.com/eb123434/diario-apk/50e6e100c08ac63c2cfbba8b03b26809333c5758/Diariolau-1.1.1-22.apk",
-  "bytes": 69856829,
-  "md5": "0de3bcd8bc5dc1eea0b03a81e5bad256",
-  "notes": "Busca de atualizações mais confiável, com acesso direto ao GitHub e avisos claros quando a consulta falha.",
-  "publishedAt": "2026-11-27T02:57:50.375Z"
+  "versionCode": 23,
+  "versionName": "1.2.0",
+  "url": "https://raw.githubusercontent.com/eb123434/diario-apk/4fd223aba7afdec40f70025fc25fabdeff7c4270/Diariolau-1.2.0-23.apk",
+  "bytes": 69853489,
+  "md5": "994b4893b7a73fbda48e1d5d3493a859",
+  "notes": "Atualize para continuar usando o DiárioLau. Veja as melhorias nas publicações, na privacidade e no visual.",
+  "publishedAt": "2026-11-30T12:54:44.982Z"
 }

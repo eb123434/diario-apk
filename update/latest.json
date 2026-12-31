@@ -1,9 +1,9 @@
 {
-  "versionCode": 24,
-  "versionName": "1.2.1",
-  "url": "https://raw.githubusercontent.com/eb123434/diario-apk/4ef74969b1395f5f72471b83f03d9ab39e423733/Diariolau-1.2.1-24.apk",
-  "bytes": 69862369,
-  "md5": "de37bc7666b96684237204a7bdc35b3b",
-  "notes": "Sino e configurações no cabeçalho. As publicações continuam na tela ao voltar ao perfil. Ajustes ao editar o perfil e ao gerenciar contatos e bloqueios.",
-  "publishedAt": "2026-11-30T14:23:37.771Z"
+  "versionCode": 25,
+  "versionName": "1.3.0",
+  "url": "https://github.com/eb123434/diario-apk/releases/download/v1.3.0/Diariolau-1.3.0-arm64-v8a.apk",
+  "bytes": 78523331,
+  "md5": "0ab107527d6a8cd0db0dee6a843e7dde",
+  "notes": "Batalha de histórias Erike vs. Huerick e contagem da virada por fuso.",
+  "publishedAt": "2026-12-31T03:20:10.121Z"
 }
